@@ -11,11 +11,15 @@ First of all Vocascan-server needs some external libs as dependencies.
 You need to install them to get Vocascan-server running
 
 
-| Operating system | http-parser                                                  | Asio                                   | Restinio                                   |
-| :--------------- | :----------------------------------------------------------- | :------------------------------------- | :----------------------------------------- |
-| Linux            | Arch: ```sudo pacman -S http-parser```<br />Ubuntu: https://launchpad.net/ubuntu/+source/restinio | Arch: ```sudo pacman -S asio```<br />Ubuntu: | Arch: ```sudo pacman -S restinio```<br />Ubuntu: |
-| Windows          |                                                              |                                        |                                            |
-| MacOs            |                                                              |                                        |                                            |
+|             | Linux                                                        | Windows | MacOs |
+| ----------- | ------------------------------------------------------------ | ------- | ----- |
+| http-parser | Arch: ```sudo pacman -S http-parser```<br />Ubuntu: [package](https://launchpad.net/ubuntu/+source/restinio)<br />Debian |         |       |
+| Asio        | Arch: ```sudo pacman -S asio```<br />Ubuntu: ```sudo apt-get install -y libasio-dev```<br />Debian: [package](https://packages.debian.org/unstable/source/asio) |         |       |
+| Restinio    | Arch: ```sudo pacman -S restinio```<br />Ubuntu: [package](https://packages.ubuntu.com/source/groovy/restinio)<br />Debian: [package](https://packages.debian.org/search?keywords=restinio) |         |       |
+| Openssl     | Arch: ```sudo pacman -S openssl```<br />Ubuntu: ```sudo apt-get install libssl-dev```<br />Debian: ```sudo apt-get install openssl``` |         |       |
+
+Notice. Some commands or packages can be wrong because I am not familiar with every operating system / distribution. Please correct me if there are any mistakes.
+
 
 
 
