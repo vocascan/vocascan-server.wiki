@@ -10,19 +10,24 @@ First of all Vocascan-server needs some external libs as dependencies.
 
 You need to install them to get Vocascan-server running
 
-**http-parser**:
-* Windows:
-* Linux: 
-    * Arch: `sudo pacman -S restinio`
-    * Ubuntu: https://launchpad.net/ubuntu/+source/restinio
-* MacOs:
 
-In order to compile it you need cmake.
-* Windows:
-* Linux: 
-    * Arch: `sudo pacman -S cmake`
-    * Ubuntu: 
-* MacOs:
+| Operating system | http-parser                                                  | Asio                                   | Restinio                                   |
+| :--------------- | :----------------------------------------------------------- | :------------------------------------- | :----------------------------------------- |
+| Linux            | Arch: ```sudo pacman -S http-parser```<br />Ubuntu: https://launchpad.net/ubuntu/+source/restinio | Arch: ```sudo pacman -S asio```<br />Ubuntu: | Arch: ```sudo pacman -S restinio```<br />Ubuntu: |
+| Windows          |                                                              |                                        |                                            |
+| MacOs            |                                                              |                                        |                                            |
+
+
+
+
+In order to download and compile it you need to install git and cmake.
+| Operating system | Git                                   | Cmake                                   |
+| :--------------- | :------------------------------------ | --------------------------------------- |
+| Linux            | Arch: ```sudo pacman -S git```<br />Ubuntu: | Arch: ```sudo pacman -S cmake```<br />Ubuntu: |
+| Windows          |                                       |                                         |
+| MacOs            |                                       |                                         |
+
+
 
 ***
 
