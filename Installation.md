@@ -27,8 +27,8 @@ Notice. Some commands or packages can be wrong because I am not familiar with ev
 In order to download and compile it you need to install git and cmake.
 |       | Linux                                                        | Windows | MacOs |
 | ----- | ------------------------------------------------------------ | ------- | ----- |
-| Git   | Arch: sudo pacman -S git<br />Ubuntu: ```sudo apt install git-all```<br />Debian: ```sudo apt install git-all``` |         |```brew install git```(with Homebrew       |
-| Cmake | Arch: sudo pacman -S cmake<br />Ubuntu: ```sudo snap install cmake -classic```(with Snap)<br />Debian: ```sudo snap install cmake -classic```(with Snap) |[Download](https://cmake.org/download/)         |```brew install cmake```(with Homebrew)       |                                    |                                        |
+| Git   | Arch: sudo pacman -S git<br />Ubuntu: ```sudo apt install git```<br />Debian: ```sudo apt install git```<br />For other Distros have a look at [this](https://git-scm.com/download/linux) |[Download](https://git-scm.com/downloads)         |```brew install git```(with Homebrew)<br />Or [Download](https://git-scm.com/downloads)       |
+| Cmake | Arch: sudo pacman -S cmake<br />Ubuntu: ```sudo snap install cmake -classic```(with Snap)<br />Debian: ```sudo snap install cmake -classic```(with Snap) |[Download](https://cmake.org/download/)         |```brew install cmake```(with Homebrew)<br />Or [Download](https://cmake.org/download/)       |                                    |                                        |
 
 
 
