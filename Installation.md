@@ -1,4 +1,4 @@
-This guide will get you through the installation and setup of your own Vocascan server
+This guide will get you through the installation of your own Vocascan server
 
 # Building it yourself
 
