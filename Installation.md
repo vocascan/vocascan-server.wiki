@@ -5,7 +5,7 @@ Before installing your own Vocascan server you have to setup Postgres, the datab
 
 |          | Linux                                                        | Windows                                                   | MacOs                                                    |
 | -------- | ------------------------------------------------------------ | --------------------------------------------------------- | -------------------------------------------------------- |
-| Postgres | Arch: sudo pacman -S postgres<br />Ubuntu: sudo apt install postgresql postgresql-contrib<br />Debian: apt-get install postgresql-12 (should be installed on Debian) | [Installer](https://www.postgresql.org/download/windows/) | [Installer](https://www.postgresql.org/download/macosx/) |
+| Postgres | Arch: ```sudo pacman -S postgres```<br />Ubuntu: ```sudo apt install postgresql postgresql-contrib```<br />Debian: ```apt-get install postgresql-12``` (should be preinstalled on Debian) | [Installer](https://www.postgresql.org/download/windows/) | [Installer](https://www.postgresql.org/download/macosx/) |
 
 Now we have to setup our user and database
 
