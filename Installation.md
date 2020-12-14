@@ -1,5 +1,46 @@
 This guide will get you through the installation of your own Vocascan server
 
+# Postgres
+Before installing your own Vocascan server you have to setup Postgres, the database we will use in the background
+
+|          | Linux                                                        | Windows                                                   | MacOs                                                    |
+| -------- | ------------------------------------------------------------ | --------------------------------------------------------- | -------------------------------------------------------- |
+| Postgres | Arch: sudo pacman -S postgres<br />Ubuntu: sudo apt install postgresql postgresql-contrib<br />Debian: apt-get install postgresql-12 (should be installed on Debian) | [Installer](https://www.postgresql.org/download/windows/) | [Installer](https://www.postgresql.org/download/macosx/) |
+
+Now we have to setup our user and database
+
+Login to the standart postgres user
+```
+sudo -i -u postgres
+```
+create a new superuser
+```
+[postgres@Laptop ~]$ createuser -P -s -e <<your_superuser_name>>
+```
+```
+Enter password for new role: <<your_password>>
+Enter it again: <<your_password>>
+```
+
+After that create a normal user that will interact with the server
+```
+[postgres@Laptop ~]$ createuser -P -S -D -R -e <<your_username>>
+```
+
+
+Create the database
+```
+[postgres@Laptop ~]$ createdb vocascan
+```
+
+At the end log out
+```
+[postgres@Laptop ~]$ exit
+```
+Your postgres database has been set up
+
+
+
 # Building it yourself
 
 First of all Vocascan-server needs some external libs as dependencies.
