@@ -48,6 +48,7 @@ First of all Vocascan-server needs some external libs as dependencies.
 1. [http-parser](https://github.com/nodejs/http-parser) 
 2. [Asio](https://github.com/chriskohlhoff/asio)
 3. [Restinio](https://github.com/Stiffstream/restinio)
+4. [Openssl](https://github.com/openssl/openssl)
 
 You need to install them to get Vocascan-server running
 
