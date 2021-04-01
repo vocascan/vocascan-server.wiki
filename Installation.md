@@ -1,3 +1,5 @@
+# DEPRECATED
+
 This guide will get you through the installation of your own Vocascan server
 
 # Postgres
