@@ -45,7 +45,7 @@ Open .env file and fill in your details
 nano .env
 ```
 
-For more details about the environment variables see [configuration guide](./Configuration.md).
+For more details about the environment variables see [configuration guide](./Configuration).
 
 #### 6. Start vocascan-server
 
@@ -111,7 +111,7 @@ curl "https://raw.githubusercontent.com/vocascan/vocascan-server/main/docker/doc
 nano docker-compose.yml
 ```
 
-For details about the environment variables see [configuration guide](./Configuration.md).
+For details about the environment variables see [configuration guide](./Configuration).
 
 #### 5. Start vocascan-server
 
