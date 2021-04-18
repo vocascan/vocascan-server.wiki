@@ -1,1 +1,0 @@
-This guide will get you through the setup of your own Vocascan server
